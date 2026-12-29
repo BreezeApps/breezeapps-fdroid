@@ -54,7 +54,7 @@ jobs:
           mkdir -p ~/.config/breezeapps-fdroid
           base64 -d <<< "$KEYSTORE_BASE64" > ~/.config/breezeapps-fdroid/keystore.p12
           umask 022
-          "$RUNNER_TEMP/fdroid/bin/fdroid" update
+          FDROID="$RUNNER_TEMP/fdroid/bin/fdroid" scripts/sign-index.sh
           rm ~/.config/breezeapps-fdroid/keystore.p12
 
       - name: Publish
