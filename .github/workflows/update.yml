@@ -1,0 +1,68 @@
+name: update
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Sign the index again even without a new version
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  actions: write
+
+concurrency: update
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Keep the schedule active
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/enable"
+
+      - name: Look for a new version
+        id: check
+        run: |
+          scripts/update-yfokon.sh
+          if [ -n "$(git status --porcelain)" ] || [ "${{ inputs.force }}" = true ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install fdroidserver
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/fdroid"
+          "$RUNNER_TEMP/fdroid/bin/pip" install -q fdroidserver==2.4.5
+
+      - name: Sign the index
+        if: steps.check.outputs.changed == 'true'
+        env:
+          KEYSTORE_BASE64: ${{ secrets.FDROID_KEYSTORE_BASE64 }}
+          FDROID_REPO_PASS: ${{ secrets.FDROID_REPO_PASS }}
+        run: |
+          umask 077
+          mkdir -p ~/.config/breezeapps-fdroid
+          base64 -d <<< "$KEYSTORE_BASE64" > ~/.config/breezeapps-fdroid/keystore.p12
+          umask 022
+          "$RUNNER_TEMP/fdroid/bin/fdroid" update
+          rm ~/.config/breezeapps-fdroid/keystore.p12
+
+      - name: Publish
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m "Update the repository (Yfokon $(sed -n 's/^CurrentVersion: //p' metadata/fr.breezeapps.yfokon.yml))"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
