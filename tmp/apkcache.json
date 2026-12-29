@@ -36,5 +36,201 @@
     "size": 72576401,
     "apkName": "SparksLyse.Chat_0.1.0_universal.apk",
     "added": 1792572023.074403
+  },
+  "Yfokon_1.0.10_arm64-v8a.apk": {
+    "hash": "3f71c7d0b7a9b90400161d59a649d120f84d1e8730f5caa3d58f285633010f5e",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "fr.breezeapps.yfokon.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "fr.breezeapps.yfokon",
+    "versionCode": 10000102,
+    "name": "Yfokon",
+    "versionName": "1.0.10",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 37,
+    "nativecode": [
+      "arm64-v8a"
+    ],
+    "sig": "fded5c5967028e6572d68cd57b3c32ca",
+    "signer": "c70952f2045fff1a0305e1d850673f926026b5197bb97feb749ffff6a5a73f74",
+    "size": 26110621,
+    "apkName": "Yfokon_1.0.10_arm64-v8a.apk",
+    "added": 1798545596.668635
+  },
+  "Yfokon_1.0.10_armeabi-v7a.apk": {
+    "hash": "cad73bf612e28c134ff2b48a3815e5a1c7548ebcad8e28dadca9fa1a526804b7",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "fr.breezeapps.yfokon.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "fr.breezeapps.yfokon",
+    "versionCode": 10000101,
+    "name": "Yfokon",
+    "versionName": "1.0.10",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 37,
+    "nativecode": [
+      "armeabi-v7a"
+    ],
+    "sig": "fded5c5967028e6572d68cd57b3c32ca",
+    "signer": "c70952f2045fff1a0305e1d850673f926026b5197bb97feb749ffff6a5a73f74",
+    "size": 19472971,
+    "apkName": "Yfokon_1.0.10_armeabi-v7a.apk",
+    "added": 1798545596.904334
+  },
+  "Yfokon_1.0.10_x86.apk": {
+    "hash": "a5ba8e016a8f2507fcc500ef90149d8abe762758f315eb1c6e87a50f839bba7f",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "fr.breezeapps.yfokon.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "fr.breezeapps.yfokon",
+    "versionCode": 10000103,
+    "name": "Yfokon",
+    "versionName": "1.0.10",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 37,
+    "nativecode": [
+      "x86"
+    ],
+    "sig": "fded5c5967028e6572d68cd57b3c32ca",
+    "signer": "c70952f2045fff1a0305e1d850673f926026b5197bb97feb749ffff6a5a73f74",
+    "size": 25922603,
+    "apkName": "Yfokon_1.0.10_x86.apk",
+    "added": 1798545597.174934
+  },
+  "Yfokon_1.0.10_x86_64.apk": {
+    "hash": "c35e4ebdd7f64355aaffef2c7ea2865660a8d583d17be9775e09c4ed36b58157",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "fr.breezeapps.yfokon.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "fr.breezeapps.yfokon",
+    "versionCode": 10000104,
+    "name": "Yfokon",
+    "versionName": "1.0.10",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 37,
+    "nativecode": [
+      "x86_64"
+    ],
+    "sig": "fded5c5967028e6572d68cd57b3c32ca",
+    "signer": "c70952f2045fff1a0305e1d850673f926026b5197bb97feb749ffff6a5a73f74",
+    "size": 25588010,
+    "apkName": "Yfokon_1.0.10_x86_64.apk",
+    "added": 1798545597.423418
   }
 }

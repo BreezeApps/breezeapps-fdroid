@@ -1,0 +1,15 @@
+Categories:
+  - Task
+License: GPL-3.0-only
+AuthorName: BreezeApps
+SourceCode: https://github.com/BreezeApps/Yfokon
+IssueTracker: https://github.com/BreezeApps/Yfokon/issues
+Changelog: https://github.com/BreezeApps/Yfokon/releases
+
+Name: Yfokon
+
+AllowedAPKSigningKeys: c70952f2045fff1a0305e1d850673f926026b5197bb97feb749ffff6a5a73f74
+
+ArchivePolicy: 12
+CurrentVersion: 1.0.10
+CurrentVersionCode: 10000104
