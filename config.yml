@@ -118,7 +118,7 @@ archive_icon: "icon.png"
 # The key (from the keystore defined below) to be used for signing the
 # repository itself. This is the same name you would give to keytool or
 # jarsigner using -alias. (Not needed in an unsigned repository).
-repo_keyalias: marvideo-pc
+repo_keyalias: breezeapps
 
 # Optionally, the public key for the key defined by repo_keyalias above can
 # be specified here. There is no need to do this, as the public key can and
@@ -133,7 +133,7 @@ repo_keyalias: marvideo-pc
 # configure F-Droid to use a smartcard, set the keystore file using the keyword
 # "NONE" (i.e. keystore: "NONE"). That makes Java find the keystore on the
 # smartcard based on 'smartcardoptions' below.
-keystore: keystore.p12
+keystore: ~/.config/breezeapps-fdroid/keystore.p12
 
 # You should not need to change these at all, unless you have a very
 # customized setup for using smartcards in Java with keytool/jarsigner
@@ -146,15 +146,15 @@ keystore: keystore.p12
 # different than the keypass below, it can be OK to store the password in this
 # file for real use. But in general, sensitive passwords should not be stored
 # in text files!
-keystorepass: O+tQZupgKJY7JzaEyG+otRm1w1oDRmcEFjlJCt0re0o=
+keystorepass: {env: FDROID_REPO_PASS}
 
 # The password for keys - the same is used for each auto-generated key as well
 # as for the repository key. You should not normally store this password in a
 # file since it is a sensitive password.
-keypass: O+tQZupgKJY7JzaEyG+otRm1w1oDRmcEFjlJCt0re0o=
+keypass: {env: FDROID_REPO_PASS}
 
 # The distinguished name used for all keys.
-keydname: CN=marvideo-pc, OU=F-Droid
+keydname: CN=BreezeApps, OU=F-Droid
 
 # Use this to override the auto-generated key aliases with specific ones
 # for particular applications. Normally, just leave it empty.
