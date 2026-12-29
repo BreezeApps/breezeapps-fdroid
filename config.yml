@@ -60,7 +60,7 @@ repo_url: https://breezeapps.github.io/breezeapps-fdroid/repo
 #
 repo_name: BreezeApps
 repo_description: |-
-    Dépôt officiel des applications Android de BreezeApps et autres application verifiér.
+    Dépôt officiel des applications Android de BreezeApps et autres applications vérifiées.
 # As above, but for the archive repo.
 #
 archive_url: https://breezeapps.github.io/breezeapps-fdroid/archive
